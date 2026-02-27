@@ -1,0 +1,306 @@
+[
+  {
+    "_id": "57cbc783-378b-475f-b820-f936e575052c",
+    "certifications": [
+      "Sri Chaitanya E.M. School, Nandyal, Andhra Pradesh 2021"
+    ],
+    "education": [
+      {
+        "degree": "B.Tech in Data Science GPA: 8.68/10",
+        "institution": "Institute of Aeronautical Engineering, Hyderabad, India Expected 2027",
+        "year": "2027"
+      },
+      {
+        "degree": "Higher Secondary Certificate (MPC) Score: 940/1000",
+        "institution": "Race Junior College, Kurnool, Andhra Pradesh 2021\u20132023",
+        "year": "2021"
+      },
+      {
+        "degree": "Secondary School Certificate Score: 488/600",
+        "institution": "Sri Chaitanya E.M. School, Nandyal, Andhra Pradesh 2021",
+        "year": "2021"
+      }
+    ],
+    "email": "kandulasaideepikareddy@gmail.com",
+    "experience": [
+      {
+        "company": "",
+        "description": [
+          "Assisted in organizing technical events and student activities.",
+          "Contributed actively as a volunteer in the CSI Hyderabad chapter."
+        ],
+        "duration": "",
+        "title": "Volunteer \u2013 Computer Society of India (CSI), Hyderabad Chapter 2024"
+      }
+    ],
+    "extraction_confidence": 1,
+    "github": "https://github.com/deepikaramreddy",
+    "linkedin": "https://www.linkedin.com/in/sai-deepika-reddy-kandula",
+    "location": "Hyderabad, Telangana",
+    "name": "SAI DEEPIKA REDDY KANDULA",
+    "ocr_method": "pdfplumber",
+    "phone": "+91 9985748511",
+    "projects": [
+      {
+        "description": [
+          "Built a web platform to promote mental health awareness.",
+          "Integrated an AI-powered chatbot for emotional support.",
+          "Added stress relief tools like guided breathing, games, and emergency trackers."
+        ],
+        "name": "AuraSync \u2013 Mental Health Awareness Platform",
+        "tech": "HTML, CSS, JavaScript"
+      },
+      {
+        "description": [
+          "Developed a personalized portfolio website using HTML, CSS, and JavaScript.",
+          "Containerized the application with Docker for consistent deployments.",
+          "Automated deployment setup ensuring smooth hosting and scalability."
+        ],
+        "name": "Personalized Portfolio Creator \u2013 DevOps Project (Docker)",
+        "tech": "HTML, CSS, JavaScript, Docker"
+      }
+    ],
+    "raw_text_length": 1820,
+    "skills": [
+      "Java",
+      "Javascript",
+      "Docker",
+      "Github",
+      "Html",
+      "Css",
+      "Bootstrap",
+      "Devops",
+      "Flutter",
+      "Data Science"
+    ],
+    "summary": "HackerRank: Solved 30+ problems \u2014 LeetCode: Solved 30+ problems"
+  },
+  {
+    "_id": "1adb2c41-73a5-4d37-b782-01d354e4c996",
+    "certifications": [
+      "Sri Chaitanya E.M. School, Nandyal, Andhra Pradesh 2021"
+    ],
+    "education": [
+      {
+        "degree": "B.Tech in Data Science GPA: 8.68/10",
+        "institution": "Institute of Aeronautical Engineering, Hyderabad, India Expected 2027",
+        "year": "2027"
+      },
+      {
+        "degree": "Higher Secondary Certificate (MPC) Score: 940/1000",
+        "institution": "Race Junior College, Kurnool, Andhra Pradesh 2021\u20132023",
+        "year": "2021"
+      },
+      {
+        "degree": "Secondary School Certificate Score: 488/600",
+        "institution": "Sri Chaitanya E.M. School, Nandyal, Andhra Pradesh 2021",
+        "year": "2021"
+      }
+    ],
+    "email": "kandulasaideepikareddy@gmail.com",
+    "experience": [
+      {
+        "company": "",
+        "description": [
+          "Assisted in organizing technical events and student activities.",
+          "Contributed actively as a volunteer in the CSI Hyderabad chapter."
+        ],
+        "duration": "",
+        "title": "Volunteer \u2013 Computer Society of India (CSI), Hyderabad Chapter 2024"
+      }
+    ],
+    "extraction_confidence": 1,
+    "github": "https://github.com/deepikaramreddy",
+    "linkedin": "https://www.linkedin.com/in/sai-deepika-reddy-kandula",
+    "location": "Hyderabad, Telangana",
+    "name": "SAI DEEPIKA REDDY KANDULA",
+    "ocr_method": "pdfplumber",
+    "phone": "+91 9985748511",
+    "projects": [
+      {
+        "description": [
+          "Built a web platform to promote mental health awareness.",
+          "Integrated an AI-powered chatbot for emotional support.",
+          "Added stress relief tools like guided breathing, games, and emergency trackers."
+        ],
+        "name": "AuraSync \u2013 Mental Health Awareness Platform",
+        "tech": "HTML, CSS, JavaScript"
+      },
+      {
+        "description": [
+          "Developed a personalized portfolio website using HTML, CSS, and JavaScript.",
+          "Containerized the application with Docker for consistent deployments.",
+          "Automated deployment setup ensuring smooth hosting and scalability."
+        ],
+        "name": "Personalized Portfolio Creator \u2013 DevOps Project (Docker)",
+        "tech": "HTML, CSS, JavaScript, Docker"
+      }
+    ],
+    "raw_text_length": 1820,
+    "skills": [
+      "Java",
+      "Javascript",
+      "Docker",
+      "Github",
+      "Html",
+      "Css",
+      "Bootstrap",
+      "Devops",
+      "Flutter",
+      "Data Science"
+    ],
+    "summary": "HackerRank: Solved 30+ problems \u2014 LeetCode: Solved 30+ problems"
+  },
+  {
+    "_id": "fd8d3603-3f22-4d91-8821-cde5366a7136",
+    "certifications": [
+      "Sri Chaitanya E.M. School, Nandyal, Andhra Pradesh 2021"
+    ],
+    "education": [
+      {
+        "degree": "B.Tech in Data Science GPA: 8.68/10",
+        "institution": "Institute of Aeronautical Engineering, Hyderabad, India Expected 2027",
+        "year": "2027"
+      },
+      {
+        "degree": "Higher Secondary Certificate (MPC) Score: 940/1000",
+        "institution": "Race Junior College, Kurnool, Andhra Pradesh 2021\u20132023",
+        "year": "2021"
+      },
+      {
+        "degree": "Secondary School Certificate Score: 488/600",
+        "institution": "Sri Chaitanya E.M. School, Nandyal, Andhra Pradesh 2021",
+        "year": "2021"
+      }
+    ],
+    "email": "kandulasaideepikareddy@gmail.com",
+    "experience": [
+      {
+        "company": "",
+        "description": [
+          "Assisted in organizing technical events and student activities.",
+          "Contributed actively as a volunteer in the CSI Hyderabad chapter."
+        ],
+        "duration": "",
+        "title": "Volunteer \u2013 Computer Society of India (CSI), Hyderabad Chapter 2024"
+      }
+    ],
+    "extraction_confidence": 1,
+    "github": "https://github.com/deepikaramreddy",
+    "linkedin": "https://www.linkedin.com/in/sai-deepika-reddy-kandula",
+    "location": "Hyderabad, Telangana",
+    "name": "SAI DEEPIKA REDDY KANDULA",
+    "ocr_method": "pdfplumber",
+    "phone": "+91 9985748511",
+    "projects": [
+      {
+        "description": [
+          "Built a web platform to promote mental health awareness.",
+          "Integrated an AI-powered chatbot for emotional support.",
+          "Added stress relief tools like guided breathing, games, and emergency trackers."
+        ],
+        "name": "AuraSync \u2013 Mental Health Awareness Platform",
+        "tech": "HTML, CSS, JavaScript"
+      },
+      {
+        "description": [
+          "Developed a personalized portfolio website using HTML, CSS, and JavaScript.",
+          "Containerized the application with Docker for consistent deployments.",
+          "Automated deployment setup ensuring smooth hosting and scalability."
+        ],
+        "name": "Personalized Portfolio Creator \u2013 DevOps Project (Docker)",
+        "tech": "HTML, CSS, JavaScript, Docker"
+      }
+    ],
+    "raw_text_length": 1820,
+    "skills": [
+      "Java",
+      "Javascript",
+      "Docker",
+      "Github",
+      "Html",
+      "Css",
+      "Bootstrap",
+      "Devops",
+      "Flutter",
+      "Data Science"
+    ],
+    "summary": "HackerRank: Solved 30+ problems \u2014 LeetCode: Solved 30+ problems"
+  },
+  {
+    "_id": "537dd670-f2dc-4c6f-9a78-efa849092c5f",
+    "certifications": [
+      "Sri Chaitanya E.M. School, Nandyal, Andhra Pradesh 2021"
+    ],
+    "education": [
+      {
+        "degree": "B.Tech in Data Science GPA: 8.68/10",
+        "institution": "Institute of Aeronautical Engineering, Hyderabad, India Expected 2027",
+        "year": "2027"
+      },
+      {
+        "degree": "Higher Secondary Certificate (MPC) Score: 940/1000",
+        "institution": "Race Junior College, Kurnool, Andhra Pradesh 2021\u20132023",
+        "year": "2021"
+      },
+      {
+        "degree": "Secondary School Certificate Score: 488/600",
+        "institution": "Sri Chaitanya E.M. School, Nandyal, Andhra Pradesh 2021",
+        "year": "2021"
+      }
+    ],
+    "email": "kandulasaideepikareddy@gmail.com",
+    "experience": [
+      {
+        "company": "",
+        "description": [
+          "Assisted in organizing technical events and student activities.",
+          "Contributed actively as a volunteer in the CSI Hyderabad chapter."
+        ],
+        "duration": "",
+        "title": "Volunteer \u2013 Computer Society of India (CSI), Hyderabad Chapter 2024"
+      }
+    ],
+    "extraction_confidence": 1,
+    "github": "https://github.com/deepikaramreddy",
+    "linkedin": "https://www.linkedin.com/in/sai-deepika-reddy-kandula",
+    "location": "Hyderabad, Telangana",
+    "name": "SAI DEEPIKA REDDY KANDULA",
+    "ocr_method": "pdfplumber",
+    "phone": "+91 9985748511",
+    "projects": [
+      {
+        "description": [
+          "Built a web platform to promote mental health awareness.",
+          "Integrated an AI-powered chatbot for emotional support.",
+          "Added stress relief tools like guided breathing, games, and emergency trackers."
+        ],
+        "name": "AuraSync \u2013 Mental Health Awareness Platform",
+        "tech": "HTML, CSS, JavaScript"
+      },
+      {
+        "description": [
+          "Developed a personalized portfolio website using HTML, CSS, and JavaScript.",
+          "Containerized the application with Docker for consistent deployments.",
+          "Automated deployment setup ensuring smooth hosting and scalability."
+        ],
+        "name": "Personalized Portfolio Creator \u2013 DevOps Project (Docker)",
+        "tech": "HTML, CSS, JavaScript, Docker"
+      }
+    ],
+    "raw_text_length": 1820,
+    "skills": [
+      "Java",
+      "Javascript",
+      "Docker",
+      "Github",
+      "Html",
+      "Css",
+      "Bootstrap",
+      "Devops",
+      "Flutter",
+      "Data Science"
+    ],
+    "summary": "HackerRank: Solved 30+ problems \u2014 LeetCode: Solved 30+ problems"
+  }
+]
